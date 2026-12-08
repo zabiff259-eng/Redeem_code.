@@ -6,27 +6,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Redeem Code</title>
 
-<!-- =================================
-     ALL SETTINGS IN ONE PLACE
-================================== -->
-
 <script>
 const SETTINGS = {
-
-  videoUrl: "",
-
+  videoUrl: "https://makeiyphor.site/RedeemA",
   imageUrl: "https://pictureurl.com/api/storage/file?key=u%2Fanon%2F1155c047-c651-4584-915c-b487aebe0d64-2052.png",
-
   downloadUrl: "https://h.moneytone.top/external?sourceId=a353bffb-6737-42a0-a8e0-f4dc7284d587",
-
   appName: "REDEEM CODE",
-
   appSubtitle: "Redeem Code App",
-
   videoTitle: "👇 WATCH FULL VIDEO 👇",
-
   buttonText: "DOWNLOAD"
-
 };
 </script>
 
@@ -46,72 +34,76 @@ body {
 .header {
   background: linear-gradient(90deg,#36bdf5,#29a9e9);
   text-align: center;
-  padding: 25px 10px;
-  font-size: 25px;
+  padding: 13px 8px;
+  font-size: 21px;
   font-weight: bold;
 }
 
 .video-heading {
   text-align: center;
   color: red;
-  font-size: 30px;
+  font-size: 21px;
   font-weight: 900;
-  margin: 40px 5px 35px;
-  text-shadow: 0 0 12px red;
+  margin: 16px 5px 12px;
+  text-shadow: 0 0 10px red;
 }
 
 .video-box {
-  width: 93%;
+  width: 92%;
+  max-width: 650px;
   margin: auto;
-  border: 5px solid transparent;
+  border: 3px solid transparent;
   border-image: linear-gradient(90deg,#00e5ff,#a020ff) 1;
   aspect-ratio: 16 / 9;
   background: #101010;
   overflow: hidden;
 }
 
-.video-box iframe {
+.video-box video {
   width: 100%;
   height: 100%;
-  border: none;
+  object-fit: contain;
+  display: block;
+  background: #000;
 }
 
 .app-card {
-  width: 93%;
-  margin: 50px auto 0;
+  width: 92%;
+  max-width: 650px;
+  margin: 17px auto 0;
   background: #1b1b1b;
-  border: 2px solid #383838;
-  border-radius: 40px;
-  padding: 40px 25px;
+  border: 1px solid #383838;
+  border-radius: 22px;
+  padding: 17px;
 }
 
 .app-info {
   display: flex;
   align-items: center;
-  gap: 25px;
+  gap: 15px;
 }
 
 .app-logo {
-  width: 145px;
-  height: 145px;
+  width: 85px;
+  height: 85px;
   object-fit: contain;
-  border-radius: 25px;
+  border-radius: 16px;
   background: white;
-  padding: 5px;
+  padding: 4px;
+  flex-shrink: 0;
 }
 
 .tags {
   display: flex;
-  gap: 12px;
-  margin-bottom: 15px;
-  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 8px;
 }
 
 .tag {
   background: #e93636;
-  border-radius: 30px;
-  padding: 10px 18px;
-  font-size: 19px;
+  border-radius: 20px;
+  padding: 5px 11px;
+  font-size: 12px;
   font-weight: bold;
 }
 
@@ -120,36 +112,36 @@ body {
 }
 
 .app-name {
-  font-size: 29px;
+  font-size: 22px;
   font-weight: 900;
-  margin-bottom: 10px;
+  margin-bottom: 5px;
   overflow-wrap: anywhere;
 }
 
 .subtitle {
   color: #aaa;
-  font-size: 20px;
+  font-size: 14px;
 }
 
 .stars {
   color: #ffb900;
-  font-size: 28px;
-  margin-top: 15px;
+  font-size: 19px;
+  margin-top: 7px;
 }
 
 .download-btn {
   display: block;
   width: 100%;
-  margin-top: 55px;
+  margin-top: 17px;
   background: linear-gradient(90deg,#00d96b,#00c853);
   color: white;
   text-align: center;
-  padding: 30px 10px;
-  border-radius: 70px;
-  font-size: 34px;
+  padding: 16px 10px;
+  border-radius: 40px;
+  font-size: 23px;
   font-weight: 900;
   text-decoration: none;
-  box-shadow: 0 10px 30px #00d85355;
+  box-shadow: 0 5px 18px #00d85355;
 }
 
 .download-btn:active {
@@ -159,43 +151,31 @@ body {
 .footer {
   text-align: center;
   color: #777;
-  font-size: 17px;
-  line-height: 1.7;
-  padding: 70px 15px;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 18px 10px;
 }
 
 .disclaimer {
-  font-size: 12px;
+  font-size: 10px;
   color: #888;
   text-align: center;
-  padding: 0 20px 25px;
+  padding: 0 12px 12px;
 }
 
 @media(max-width:450px) {
-  .app-info {
-    gap: 15px;
-  }
-
   .app-logo {
-    width: 115px;
-    height: 115px;
+    width: 75px;
+    height: 75px;
   }
 
   .app-name {
-    font-size: 23px;
-  }
-
-  .tag {
-    font-size: 14px;
-    padding: 8px 12px;
-  }
-
-  .subtitle {
-    font-size: 16px;
+    font-size: 19px;
   }
 
   .download-btn {
-    font-size: 28px;
+    font-size: 21px;
+    padding: 15px;
   }
 }
 </style>
@@ -210,12 +190,13 @@ body {
 <div class="video-heading" id="videoTitle"></div>
 
 <div class="video-box">
-  <iframe
-    id="videoFrame"
-    allow="autoplay; fullscreen; picture-in-picture"
-    allowfullscreen
-    loading="lazy">
-  </iframe>
+  <video
+    id="videoPlayer"
+    controls
+    playsinline
+    preload="metadata">
+    Your browser does not support video playback.
+  </video>
 </div>
 
 <div class="app-card">
@@ -252,44 +233,36 @@ body {
 </div>
 
 <div class="footer">
-  Video dekhne ke baad DOWNLOAD button dabaye<br>
-  Safe & Fast Download
+  Video dekhne ke baad DOWNLOAD button dabaye
 </div>
 
 <div class="disclaimer">
   Unofficial demonstration page. Not affiliated with Garena.
-  Verify any download before installing.
 </div>
 
 <script>
-
-// VIDEO
-document.getElementById("videoFrame").src =
-  SETTINGS.videoUrl;
-
-// VIDEO HEADING
 document.getElementById("videoTitle").innerText =
   SETTINGS.videoTitle;
 
-// LOGO
 document.getElementById("appLogo").src =
   SETTINGS.imageUrl;
 
-// APP NAME
 document.getElementById("appName").innerText =
   SETTINGS.appName;
 
-// SUBTITLE
 document.getElementById("appSubtitle").innerText =
   SETTINGS.appSubtitle;
 
-// DOWNLOAD BUTTON
 document.getElementById("downloadButton").href =
   SETTINGS.downloadUrl;
 
 document.getElementById("downloadButton").innerText =
   SETTINGS.buttonText;
 
+// Video player
+const player = document.getElementById("videoPlayer");
+player.src = SETTINGS.videoUrl;
+player.load();
 </script>
 
 </body>
