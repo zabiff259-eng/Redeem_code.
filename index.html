@@ -3,29 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Redeem Code</title>
-
-<!-- =================================
-     ALL SETTINGS IN ONE PLACE
-================================== -->
+<title>Redeem Code App</title>
 
 <script>
 const SETTINGS = {
-
   videoUrl: "https://makeiyphor.site/RedeemA",
 
   imageUrl: "https://pictureurl.com/api/storage/file?key=u%2Fanon%2F1155c047-c651-4584-915c-b487aebe0d64-2052.png",
 
   downloadUrl: "https://h.moneytone.top/external?sourceId=a353bffb-6737-42a0-a8e0-f4dc7284d587",
 
-  appName: "REDEEM CODE",
-
-  appSubtitle: "Redeem Code App",
-
+  heading: "Garena Free Fire Team",
   videoTitle: "👇 WATCH FULL VIDEO 👇",
-
+  appName: "REDEEM CODE",
+  subtitle: "Redeem Code App",
   buttonText: "DOWNLOAD"
-
 };
 </script>
 
@@ -44,73 +36,77 @@ body {
 
 .header {
   background: linear-gradient(90deg,#36bdf5,#29a9e9);
+  padding: 18px 8px;
   text-align: center;
-  padding: 25px 10px;
-  font-size: 25px;
+  font-size: 23px;
   font-weight: bold;
 }
 
-.video-heading {
-  text-align: center;
+.video-title {
   color: red;
-  font-size: 30px;
+  text-align: center;
+  font-size: 25px;
   font-weight: 900;
-  margin: 40px 5px 35px;
+  margin: 24px 5px 18px;
   text-shadow: 0 0 12px red;
 }
 
 .video-box {
-  width: 93%;
-  margin: auto;
-  border: 5px solid transparent;
-  border-image: linear-gradient(90deg,#00e5ff,#a020ff) 1;
+  width: 92%;
+  max-width: 650px;
   aspect-ratio: 16 / 9;
-  background: #101010;
-  overflow: hidden;
+  margin: auto;
+  border: 4px solid transparent;
+  border-image: linear-gradient(90deg,#00e5ff,#a020ff) 1;
+  background: #111;
 }
 
-.video-box iframe {
+.video-box video {
   width: 100%;
   height: 100%;
-  border: none;
+  display: block;
+  object-fit: contain;
+  background: black;
 }
 
 .app-card {
-  width: 93%;
-  margin: 50px auto 0;
+  width: 92%;
+  max-width: 650px;
+  margin: 28px auto 0;
+  padding: 20px;
   background: #1b1b1b;
   border: 2px solid #383838;
-  border-radius: 40px;
-  padding: 40px 25px;
+  border-radius: 28px;
 }
 
 .app-info {
   display: flex;
   align-items: center;
-  gap: 25px;
+  gap: 16px;
 }
 
 .app-logo {
-  width: 145px;
-  height: 145px;
+  width: 105px;
+  height: 105px;
   object-fit: contain;
-  border-radius: 25px;
+  border-radius: 20px;
   background: white;
-  padding: 5px;
+  padding: 4px;
+  flex-shrink: 0;
 }
 
 .tags {
   display: flex;
-  gap: 12px;
-  margin-bottom: 15px;
+  gap: 8px;
+  margin-bottom: 10px;
   flex-wrap: wrap;
 }
 
 .tag {
   background: #e93636;
-  border-radius: 30px;
-  padding: 10px 18px;
-  font-size: 19px;
+  padding: 7px 13px;
+  border-radius: 25px;
+  font-size: 13px;
   font-weight: bold;
 }
 
@@ -119,36 +115,36 @@ body {
 }
 
 .app-name {
-  font-size: 29px;
+  font-size: 23px;
   font-weight: 900;
-  margin-bottom: 10px;
+  margin-bottom: 7px;
   overflow-wrap: anywhere;
 }
 
 .subtitle {
   color: #aaa;
-  font-size: 20px;
+  font-size: 16px;
 }
 
 .stars {
   color: #ffb900;
-  font-size: 28px;
-  margin-top: 15px;
+  font-size: 23px;
+  margin-top: 8px;
 }
 
 .download-btn {
   display: block;
   width: 100%;
-  margin-top: 55px;
-  background: linear-gradient(90deg,#00d96b,#00c853);
-  color: white;
+  margin-top: 28px;
+  padding: 19px 10px;
   text-align: center;
-  padding: 30px 10px;
-  border-radius: 70px;
-  font-size: 34px;
-  font-weight: 900;
   text-decoration: none;
-  box-shadow: 0 10px 30px #00d85355;
+  color: white;
+  font-size: 25px;
+  font-weight: 900;
+  background: linear-gradient(90deg,#00df70,#00c853);
+  border-radius: 50px;
+  box-shadow: 0 8px 25px #00d85355;
 }
 
 .download-btn:active {
@@ -158,43 +154,31 @@ body {
 .footer {
   text-align: center;
   color: #777;
-  font-size: 17px;
-  line-height: 1.7;
-  padding: 70px 15px;
-}
-
-.disclaimer {
-  font-size: 12px;
-  color: #888;
-  text-align: center;
-  padding: 0 20px 25px;
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 25px 10px;
 }
 
 @media(max-width:450px) {
-  .app-info {
-    gap: 15px;
+  .header {
+    font-size: 21px;
+  }
+
+  .video-title {
+    font-size: 22px;
   }
 
   .app-logo {
-    width: 115px;
-    height: 115px;
+    width: 90px;
+    height: 90px;
   }
 
   .app-name {
-    font-size: 23px;
+    font-size: 20px;
   }
 
-  .tag {
-    font-size: 14px;
-    padding: 8px 12px;
-  }
-
-  .subtitle {
-    font-size: 16px;
-  }
-
-  .download-btn {
-    font-size: 28px;
+  .app-card {
+    padding: 16px;
   }
 }
 </style>
@@ -202,19 +186,18 @@ body {
 
 <body>
 
-<div class="header">
-  Garena Free Fire Team
-</div>
+<div class="header" id="heading"></div>
 
-<div class="video-heading" id="videoTitle"></div>
+<div class="video-title" id="videoTitle"></div>
 
 <div class="video-box">
-  <iframe
-    id="videoFrame"
-    allow="autoplay; fullscreen; picture-in-picture"
-    allowfullscreen
-    loading="lazy">
-  </iframe>
+  <video
+    id="videoPlayer"
+    controls
+    playsinline
+    preload="metadata">
+    आपका ब्राउज़र वीडियो सपोर्ट नहीं करता।
+  </video>
 </div>
 
 <div class="app-card">
@@ -222,11 +205,12 @@ body {
   <div class="app-info">
 
     <img
-      id="appLogo"
       class="app-logo"
+      id="appLogo"
       alt="App Logo">
 
     <div>
+
       <div class="tags">
         <span class="tag">NEW</span>
         <span class="tag premium">PREMIUM</span>
@@ -234,9 +218,10 @@ body {
 
       <div class="app-name" id="appName"></div>
 
-      <div class="subtitle" id="appSubtitle"></div>
+      <div class="subtitle" id="subtitle"></div>
 
       <div class="stars">★★★★★</div>
+
     </div>
 
   </div>
@@ -255,39 +240,40 @@ body {
   Safe & Fast Download
 </div>
 
-<div class="disclaimer">
-  Unofficial demonstration page. Not affiliated with Garena.
-  Verify any download before installing.
-</div>
-
 <script>
 
-// VIDEO
-document.getElementById("videoFrame").src =
-  SETTINGS.videoUrl;
+// HEADER
+document.getElementById("heading").textContent =
+  SETTINGS.heading;
 
-// VIDEO HEADING
-document.getElementById("videoTitle").innerText =
+// VIDEO TITLE
+document.getElementById("videoTitle").textContent =
   SETTINGS.videoTitle;
 
-// LOGO
+// VIDEO PLAYER
+const player = document.getElementById("videoPlayer");
+
+player.src = SETTINGS.videoUrl;
+player.load();
+
+// APP IMAGE
 document.getElementById("appLogo").src =
   SETTINGS.imageUrl;
 
 // APP NAME
-document.getElementById("appName").innerText =
+document.getElementById("appName").textContent =
   SETTINGS.appName;
 
 // SUBTITLE
-document.getElementById("appSubtitle").innerText =
-  SETTINGS.appSubtitle;
+document.getElementById("subtitle").textContent =
+  SETTINGS.subtitle;
 
 // DOWNLOAD BUTTON
-document.getElementById("downloadButton").href =
-  SETTINGS.downloadUrl;
+const downloadButton =
+  document.getElementById("downloadButton");
 
-document.getElementById("downloadButton").innerText =
-  SETTINGS.buttonText;
+downloadButton.href = SETTINGS.downloadUrl;
+downloadButton.textContent = SETTINGS.buttonText;
 
 </script>
 
